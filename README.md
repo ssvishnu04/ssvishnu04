@@ -16,7 +16,7 @@ With 15+ years of experience in Data Engineering, Machine Learning, and Cloud Ar
 
 ---
 
-## 🔹 Featured Enterprise AI Projects
+## Featured Enterprise AI Projects
 
 ### Enterprise AI Governance & Observability Platform
 AI governance framework supporting:
@@ -57,7 +57,7 @@ Cloud-native ML platform for intelligent FNOL triage and fraud risk scoring usin
 
 ---
 
-## 🔹 Technical Stack
+## Technical Stack
 
 ### Cloud & Data Engineering
 `Azure` `ADF` `ADLS Gen2` `Databricks` `PySpark` `Delta Lake` `Lakehouse`
@@ -73,7 +73,7 @@ Cloud-native ML platform for intelligent FNOL triage and fraud risk scoring usin
 
 ---
 
-## 🔹 Current Focus
+## Current Focus
 
 - Enterprise GenAI Platforms
 - AI Governance & Responsible AI
@@ -83,10 +83,8 @@ Cloud-native ML platform for intelligent FNOL triage and fraud risk scoring usin
 
 ---
 
-## 🔹 Connect With Me
+## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/vyadavalli3471/
 - GitHub: github.com/ssvishnu04
-
----
-⭐ Building realistic enterprise AI solutions with production-focused architecture and governance patterns.
+- Email: vishnu.sss.yadavalli@gmail.com
